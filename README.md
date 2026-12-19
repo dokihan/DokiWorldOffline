@@ -1,3 +1,3 @@
 # DokiWorld Offline
 
-Releases: one signed .doki per version, installed with DokiApp (Android), and the .bps of the iOS build, applied by DokiPatcher for iOS.
+Releases: two signed .doki files per version, one for Android (DokiApp) and one for iOS (DokiPatcher for iOS).
